@@ -6,6 +6,9 @@ Your gorilla walks on its own two hands like a VR player. It can also follow peo
 
 *Made from Jed*
 
+https://discord.gg/XCUazA77mN
+
+
 ### [Download the newest version](../../releases/latest)
 
 > **Only for private rooms and modded lobbies.** In public lobbies KeyboardWalk switches itself off. Using mods in public lobbies is against Gorilla Tag's rules and can get your account banned.
