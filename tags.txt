@@ -18,3 +18,4 @@
 # VIP 0123456789abcdef01234567 BOB
 # The long code is the scrambled player ID. The name at the end is only
 # there to remember who it is, so you can change it or leave it out.
+MOD fa9e6de0807b57ec2cf795cd
