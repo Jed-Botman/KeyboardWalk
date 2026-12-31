@@ -1,0 +1,20 @@
+# KeyboardWalk tags
+#
+# Who has a picture above their head in the game. Everyone with the menu
+# (2.6.0 or newer) sees it, a few minutes after this list changes.
+#
+# How to add someone:
+# 1. In the game, open the player list and press "Tag" next to the player.
+# 2. Pick a tag. That copies a line.
+# 3. Paste that line at the bottom of this list and save it.
+# To take a tag away, delete the line.
+#
+# MOD = a big shield             VIP = a crown
+# FRIEND = two people talking    BETA = a flask, for beta testers
+# You can also change the tag into a word of your own, like HELPER.
+# It has to be one word, with at most 10 letters and numbers.
+#
+# A line looks like this, but without the # in front:
+# VIP 0123456789abcdef01234567 BOB
+# The long code is the scrambled player ID. The name at the end is only
+# there to remember who it is, so you can change it or leave it out.
